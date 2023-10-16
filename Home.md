@@ -3,7 +3,7 @@ Welcome to the "Savory Journey" recipe website! This is a platform dedicated to 
 * [Repo of this project](https://github.com/anhnguyen148/savory-journey-website) 
 * [README](https://github.com/anhnguyen148/savory-journey-website#readme)
 
-# Table of Contents
+**Table of Contents**
 1. [Contributing](#Contributing)
 2. [Features](#Features)
 3. [Technologies Used](#Technologies-Used)
