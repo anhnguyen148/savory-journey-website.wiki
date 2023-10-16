@@ -3,8 +3,8 @@
 * [Readme](https://github.com/anhnguyen148/savory-journey-website#readme)
 
 ## Team Members:
-* [Anh REPO](https://github.com/anhnguyen148) - Frontend
-* [Aaron](https://github.com/phenicieaaron) - Backend
+* [Anh's Github](https://github.com/anhnguyen148) - Frontend
+* [Aaron's Github](https://github.com/phenicieaaron) - Backend
 
 ## Technologies Used
 - **Frontend:** HTML, CSS, Bootstrap 5, Vanilla JavaScript, jQuery
