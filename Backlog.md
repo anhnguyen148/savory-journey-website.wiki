@@ -11,57 +11,57 @@
 2. **About page:**
 * [x] Create introduction section.
 
-**Homepage:**
+3. **Homepage:**
 * [ ] Implement a homepage layout.
 * [ ] Create today's recipes section.
 * [ ] Implement a "Latest Recipes" section.
 * [ ] Add navigation links to recipe detail pages.
 * [ ] Add modal for recipe's detail.
 
-**Recipe Detail Page:**
+4. **Recipe Detail Page:**
 * [ ] Create a page layout for recipe details.
 * [ ] Display recipe name, ingredients, and directions.
 * [ ] Include an image of the prepared dish.
 * [ ] Add modal for recipe's detail.
 
-**Profile Page:**
+5. * **Profile Page:**
 * [ ] Create a section welcome user with their name.
 * [ ] Display user's favorite recipe name, ingredients, and directions.
 * [ ] Include an image of the prepared dish.
 * [ ] Add modal for recipe's detail.
 
-**User Interaction:**
+6. **User Interaction:**
 * [ ] Add a "Try this out" button on every page.
 * [ ] Implement save buttons in each modal.
 
-**Deployment:**
+7. **Deployment:**
 * [ ] Deploy the frontend to a production environment.
 
 ## Backend Backlog:
 
-**Server Setup:**
+1. **Server Setup:**
 * [ ] Set up a Node.js server using Express.js.
 * [ ] Establish a connection to the MySQL database.
 
-**Database Design:**
+2. **Database Design:**
 * [ ] Design the database schema for recipes, ingredients, and directions, user.
 * [ ] Create tables for storing user's favorite recipes.
 
-**Data Management:**
+3. **Data Management:**
 * [ ] Implement API endpoints for retrieving all recipes.
 * [ ] Implement API endpoints for retrieving specific recipe when open modal.
 * [ ] Implement API endpoints for retrieving user's information.
 * [ ] Implement API endpoints for update user's favorite recipes (saved/unsaved).
 
-**Authentication and Authorization:**
+4. **Authentication and Authorization:**
 * [ ] Implement user authentication using JWT (JSON Web Tokens).
 
-**Data Validation and Security:**
+5. **Data Validation and Security:**
 * [ ] Implement input validation to prevent SQL injection and other security issues.
 * [ ] Add security measures to protect against unauthorized access.
 
-**Deployment:**
+6. **Deployment:**
 * [ ] Deploy the backend server to a production environment.
 
-**Testing and Quality Assurance:**
+7. **Testing and Quality Assurance:**
 * [ ] Conduct testing and debugging to ensure data accuracy and security.
