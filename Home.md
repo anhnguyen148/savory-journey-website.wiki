@@ -2,7 +2,7 @@
 * [Repo of this project](https://github.com/anhnguyen148/savory-journey-website) 
 * [Readme](https://github.com/anhnguyen148/savory-journey-website#readme)
 
-## Team Members:
+## Contributing:
 * [Anh](https://github.com/anhnguyen148) - Frontend
 * [Aaron](https://github.com/phenicieaaron) - Backend
 
