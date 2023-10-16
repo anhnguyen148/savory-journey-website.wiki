@@ -1,6 +1,6 @@
 # Welcome to the Savory Journey Website wiki!
 * [Repo of this project](https://github.com/anhnguyen148/savory-journey-website) 
-* [Readme](https://github.com/anhnguyen148/savory-journey-website#readme)
+* [README](https://github.com/anhnguyen148/savory-journey-website#readme)
 
 ## Contributing:
 * [Anh](https://github.com/anhnguyen148) - Frontend
