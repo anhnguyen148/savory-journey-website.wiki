@@ -24,7 +24,7 @@
 * [ ] Include an image of the prepared dish.
 * [ ] Add modal for recipe's detail.
 
-5. * **Profile Page:**
+5. **Profile Page:**
 * [ ] Create a section welcome user with their name.
 * [ ] Display user's favorite recipe name, ingredients, and directions.
 * [ ] Include an image of the prepared dish.
