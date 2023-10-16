@@ -11,7 +11,7 @@
 **About page:**
 * [x] Create introduction section.
 
-**Homepage:
+**Homepage:**
 * [ ] Implement a homepage layout.
 * [ ] Create today's recipes section.
 * [ ] Implement a "Latest Recipes" section.
@@ -34,34 +34,34 @@
 * [ ] Add a "Try this out" button on every page.
 * [ ] Implement save buttons in each modal.
 
-**Deployment:
+**Deployment:**
 * [ ] Deploy the frontend to a production environment.
 
 ## Backend Backlog:
 
-**Server Setup:
+**Server Setup:**
 * [ ] Set up a Node.js server using Express.js.
 * [ ] Establish a connection to the MySQL database.
 
-**Database Design:
+**Database Design:**
 * [ ] Design the database schema for recipes, ingredients, and directions, user.
 * [ ] Create tables for storing user's favorite recipes.
 
-**Data Management:
+**Data Management:**
 * [ ] Implement API endpoints for retrieving all recipes.
 * [ ] Implement API endpoints for retrieving specific recipe when open modal.
 * [ ] Implement API endpoints for retrieving user's information.
 * [ ] Implement API endpoints for update user's favorite recipes (saved/unsaved).
 
-**Authentication and Authorization:
+**Authentication and Authorization:**
 * [ ] Implement user authentication using JWT (JSON Web Tokens).
 
-**Data Validation and Security:
+**Data Validation and Security:**
 * [ ] Implement input validation to prevent SQL injection and other security issues.
 * [ ] Add security measures to protect against unauthorized access.
 
-**Deployment:
+**Deployment:**
 * [ ] Deploy the backend server to a production environment.
 
-**Testing and Quality Assurance:
+**Testing and Quality Assurance:**
 * [ ] Conduct testing and debugging to ensure data accuracy and security.
