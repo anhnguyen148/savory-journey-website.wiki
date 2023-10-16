@@ -1,5 +1,9 @@
 # Welcome to the Savory Journey Website wiki!
 
+## Team Members:
+* [Anh REPO](https://github.com/anhnguyen148) 
+* [Aaron](https://github.com/phenicieaaron)
+
 ## Frontend Backlog:
 
 1. **Design and Layout:**
