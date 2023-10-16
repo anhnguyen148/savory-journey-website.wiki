@@ -4,6 +4,12 @@
 * [Anh REPO](https://github.com/anhnguyen148) 
 * [Aaron](https://github.com/phenicieaaron)
 
+## Technologies Used
+- **Frontend:** HTML, CSS, Bootstrap 5, Vanilla JavaScript, jQuery
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL
+- **User Authentication:** JSON Web Tokens (JWT)
+
 ## Frontend Backlog:
 
 1. **Design and Layout:**
