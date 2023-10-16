@@ -3,10 +3,10 @@ Welcome to the Savory Journey Website wiki!
 ### Frontend Backlog:
 
 ## Design and Layout:
-[ ] Design the about page.
-[ ] Design the homepage.
-[ ] Design the recipe detail page.
-[ ] Implement a user-friendly user interface (UI).
+* [ ] Design the about page.
+* [ ] Design the homepage.
+* [ ] Design the recipe detail page.
+* [ ] Implement a user-friendly user interface (UI).
 
 ## About page:
 [x] Create introduction section.
