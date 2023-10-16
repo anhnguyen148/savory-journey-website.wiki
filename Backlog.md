@@ -2,13 +2,13 @@
 
 ## Frontend Backlog:
 
-### Design and Layout:
+Design and Layout:
 * [ ] Design the about page.
 * [ ] Design the homepage.
 * [ ] Design the recipe detail page.
 * [ ] Implement a user-friendly user interface (UI).
 
-### About page:
+About page:
 * [x] Create introduction section.
 
 ###  Homepage:
