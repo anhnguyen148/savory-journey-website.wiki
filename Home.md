@@ -19,6 +19,8 @@ Welcome to the "Savory Journey" recipe website! This is a platform dedicated to 
 - **Database:** MySQL
 - **User Authentication:** JSON Web Tokens (JWT)
 
+# Backlog:
+
 ## Frontend Backlog:
 
 1. **Design and Layout:**
