@@ -1,4 +1,8 @@
 # Welcome to the Savory Journey Website wiki!
+* [Repo](https://github.com/anhnguyen148/savory-journey-website) 
+* [Readme](https://github.com/anhnguyen148/savory-journey-website#readme)
+
+https://github.com/anhnguyen148/savory-journey-website#readme
 
 ## Team Members:
 * [Anh REPO](https://github.com/anhnguyen148) 
