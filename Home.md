@@ -1,7 +1,8 @@
 # Welcome to the Savory Journey Website wiki!
 Welcome to the "Savory Journey" recipe website! This is a platform dedicated to food enthusiasts and home chefs, allowing you to explore a world of flavors, cultures, and culinary traditions. Whether you're looking for mouthwatering recipes, culinary inspiration, or simply a culinary adventure, you've come to the right place.
 * [Repo of this project](https://github.com/anhnguyen148/savory-journey-website) 
-* [README](https://github.com/anhnguyen148/savory-journey-website#readme)
+* [README](https://github.com/anhnguyen148/savory-journey-website#readme) 
+* [Backlog](https://gist.github.com/anhnguyen148/7f9bd515dd4795339f69763d626834d0)
 
 # Table of Contents
 1. [Contributing](#Contributing)
