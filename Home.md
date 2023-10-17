@@ -7,7 +7,6 @@ Welcome to the "Savory Journey" recipe website! This is a platform dedicated to 
 1. [Contributing](#Contributing)
 2. [Features](#Features)
 3. [Technologies Used](#Technologies-Used)
-4. [Backlog](#Backlog)
 
 ## Contributing:
 * [Anh](https://github.com/anhnguyen148) - Frontend
