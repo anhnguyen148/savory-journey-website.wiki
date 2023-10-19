@@ -1,6 +1,6 @@
 ## Notes From MEETING:
 * Write README, Wiki, Backlog
-* Create Milestone for every sprint
+* Create Milestones for every sprint
 * Include issues
 * Use Git Projects Feature
 * Team introduction
