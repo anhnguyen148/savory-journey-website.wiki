@@ -26,3 +26,15 @@ Welcome to the "Savory Journey" recipe website! This is a platform dedicated to 
 - **Backend:** Node.js, Express.js
 - **Database:** MySQL
 - **User Authentication:** JSON Web Tokens (JWT)
+
+![image](https://github.com/anhnguyen148/savory-journey-website/assets/112355299/4e297fe1-619c-4b6c-8470-68465eb80b35)
+
+![image](https://github.com/anhnguyen148/savory-journey-website/assets/112355299/6b766570-8c2c-4558-8d95-ded0fd2e1960)
+
+![image](https://github.com/anhnguyen148/savory-journey-website/assets/112355299/3ec266ed-bcf4-42e5-a471-8c4683fc5a3b)
+
+![image](https://github.com/anhnguyen148/savory-journey-website/assets/112355299/d4173bb0-9c0b-4157-8ed5-f73da91d788a)
+
+
+
+
