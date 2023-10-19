@@ -27,6 +27,8 @@ Welcome to the "Savory Journey" recipe website! This is a platform dedicated to 
 - **Database:** MySQL
 - **User Authentication:** JSON Web Tokens (JWT)
 
+<img width="654" alt="image" src="https://github.com/anhnguyen148/savory-journey-website/assets/112355299/51ef7415-775e-4b79-919e-9fb1d4f6c928">
+
 ![image](https://github.com/anhnguyen148/savory-journey-website/assets/112355299/45e7f1a0-73b8-4113-a6b0-68ca75b4e914)
 
 ![image](https://github.com/anhnguyen148/savory-journey-website/assets/112355299/1c7a2d7f-36ca-402b-b634-ba8b7f521f07)
