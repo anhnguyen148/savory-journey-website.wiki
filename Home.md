@@ -35,6 +35,8 @@ Welcome to the "Savory Journey" recipe website! This is a platform dedicated to 
 
 ![image](https://github.com/anhnguyen148/savory-journey-website/assets/112355299/3483400d-61b5-4746-a9a5-ebbf61dd16bf)
 
+<img width="1115" alt="image" src="https://github.com/anhnguyen148/savory-journey-website/assets/112355299/2ceed501-8da5-4eec-897b-586da6173185">
+
 ![image](https://github.com/anhnguyen148/savory-journey-website/assets/112355299/f0d87715-ae67-4b7a-9cfb-2be30c6af026)
 
 
