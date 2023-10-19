@@ -10,7 +10,7 @@
 
 ## What we plan for sprint 2:
 * The website's ready to go live
-* Use Git Project feature for next sprint
-* All recipes, login, signup site
+* Use Git Project feature
+* Frontend for All recipes, login, signup site
 * Backend for signup-login
 * Grant login token, session for user
