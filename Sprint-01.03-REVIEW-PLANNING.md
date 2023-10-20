@@ -15,6 +15,7 @@ In-Class Demo Notes:
 
 - ToDo:
   * Merge the existing two repos (frontend and backend)
+  * Begin using the github projects section
   * Begin to address new Sprint02 issues: 
 ![Sprint02 issues](https://github.com/anhnguyen148/savory-journey-website/assets/122556080/4b864460-e7b5-4555-b375-9eceab6dab91)
 
