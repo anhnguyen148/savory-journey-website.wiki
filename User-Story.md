@@ -6,22 +6,22 @@
 
 **Criteria:**
 
-1. Search for Quick Recipes:
+**1.** Search for Quick Recipes:
 
-I can enter a search term, such as "pasta" and the website will provide me with a list of pasta recipes.
+> I can enter a search term, such as "pasta" and the website will provide me with a list of pasta recipes.
 
-2. Clear Instructions:
+**2.** Clear Instructions:
 
-Each recipe page should have clear and concise instructions that are easy to follow, even for someone with limited cooking experience.
+> Each recipe page should have clear and concise instructions that are easy to follow, even for someone with limited cooking experience.
 
-3. Ingredients List:
+**3.** Ingredients List:
 
-Each recipe should include a list of ingredients that I can easily find at an affordable grocery store.
+> Each recipe should include a list of ingredients that I can easily find at an affordable grocery store.
 
-4. Estimated cooking skill needed:
+**4.** Estimated cooking skill needed:
 
-I should be able to see if I can make the recipe with my current cooking skill (Easy, Medium, Hard)
+> I should be able to see if I can make the recipe with my current cooking skill (Easy, Medium, Hard)
 
-5. Save:
+**5.** Save:
 
-I have the option to save my favorite recipes for later.
+> I have the option to save my favorite recipes for later.
