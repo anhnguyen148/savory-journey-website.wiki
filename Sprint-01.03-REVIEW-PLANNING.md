@@ -1,3 +1,10 @@
+## Time, Location, Participants:
+* Time: 12:30PM 10/19/2023
+* Location: Classroom
+* Participants: Aaron, Anh
+
+## Notes From MEETING:
+
 In-Class Demo Notes:
 
 - Narrow scope and user story: specify a target audience (college students/full-time workers).
