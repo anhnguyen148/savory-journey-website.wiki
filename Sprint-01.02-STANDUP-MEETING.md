@@ -1,7 +1,7 @@
 ## Time, Location, Participants:
-Time: 3:15PM 10/12/2023
-Location: Dr. Cumbie's Office
-Participants: Anh
+* Time: 3:15PM 10/12/2023
+* Location: Dr. Cumbie's Office
+* Participants: Anh
 
 ## Notes From MEETING:
 
