@@ -10,12 +10,12 @@
 > * check at the Homepage if all saved recipes show up. 
 3. [Features and Technologies](https://github.com/anhnguyen148/savory-journey-website#readme)
 4. How does the backend work? 
-* [Signup](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/signup.php#L49)
-* [Grant token and other function (DPY)](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/function.inc.php#L39)
-* [Verify token](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/verifyEmail.php#L26C5-L26C5)
-* When user login we will create a token and send it back to frontend and store it in local storage of the browser.
-* [Save recipe](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/saveRecipe.php#L20)
-* [Remove recipe](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/removeRecipe.php#L20)
-  (what if I don't check token in the header every time user sends a request to make some changes in my database, they open the dev tool and know what information they need and use the third application to manipulate my database without any knowledges from the true user, such as Postman, but in this case, it will return the error "Token is missing")
-* [Endpoint for all recipes](https://qanguyen.net/recipes-backend/getAllRecipes.php)
-* [Endpoint for recipe with id 2](https://qanguyen.net/recipes-backend/getRecipe.php?Id=2)
+> * [Signup](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/signup.php#L49)
+> * [Grant token and other function (DPY)](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/function.inc.php#L39)
+> * [Verify token](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/verifyEmail.php#L26C5-L26C5)
+> * When user login we will create a token and send it back to frontend and store it in local storage of the browser.
+> * [Save recipe](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/saveRecipe.php#L20)
+> * [Remove recipe](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/removeRecipe.php#L20)
+>   (what if I don't check token in the header every time user sends a request to make some changes in my database, they open the dev tool and know what information they need and use the third application to manipulate my database without any knowledges from the true user, such as Postman, but in this case, it will return the error "Token is missing")
+> * [Endpoint for all recipes](https://qanguyen.net/recipes-backend/getAllRecipes.php)
+> * [Endpoint for recipe with id 2](https://qanguyen.net/recipes-backend/getRecipe.php?Id=2)
