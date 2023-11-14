@@ -1,5 +1,5 @@
-1. [User Story](https://github.com/anhnguyen148/savory-journey-website/wiki/User-Story)
-2. Take a look at the website [Savory Journey](https://qanguyen.net/savory-journey/index.html) 
+#### 1. [User Story](https://github.com/anhnguyen148/savory-journey-website/wiki/User-Story)
+### 2. Take a look at the website [Savory Journey](https://qanguyen.net/savory-journey/index.html) 
 > * Main page
 > * click save recipe.
 > * signup (make some mistakes for error to show up).
