@@ -13,6 +13,7 @@
 > * [Endpoint for all recipes](https://qanguyen.net/recipes-backend/getAllRecipes.php)
 > * [Endpoint for recipe with id 2](https://qanguyen.net/recipes-backend/getRecipe.php?Id=2)
 > * [Signup - Grant verification code then send it to user's email](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/signup.php#L49)
+> * Dababase tables on terminal - show row of new user
 > * [Grant token and other function (DPY)](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/function.inc.php#L39)
 > * [Verify token](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/verifyEmail.php#L26C5-L26C5) When user login we will create a token and send it back to frontend and store it in local storage of the browser and save it for other feature such as saving, removing recipes (open dev tool)
 > * [Save recipe](https://github.com/anhnguyen148/savory-journey-website/blob/56c72c54b435aa906daaf3465371e5d9c035486f/backend/saveRecipe.php#L20)
