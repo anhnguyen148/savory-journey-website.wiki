@@ -1,10 +1,10 @@
-### 1. [User Story](https://github.com/anhnguyen148/savory-journey-website/wiki/User-Story)
-### 2. Take a look at the website [Savory Journey](https://qanguyen.net/savory-journey/index.html) 
+1. [User Story](https://github.com/anhnguyen148/savory-journey-website/wiki/User-Story)
+2. Take a look at the website [Savory Journey](https://qanguyen.net/savory-journey/index.html) 
 > * Main page
 > * click save recipe.
 > * signup (make some mistakes for error to show up).
-> * verify token.
-> * login (make some mistakes for error to show up).
+> * login (trying login without verifying token).
+> * verify token --> login again
 > * save recipe from Main page - go check from Home page.
 > * browse more in recipes page, doing search, remove recipe.
 > * check at the Homepage if all saved recipes show up. 
