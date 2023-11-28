@@ -8,7 +8,7 @@
 > * save recipe from Main page - go check from Home page.
 > * browse more in recipes page, doing search, remove recipe.
 > * check at the Homepage if all saved recipes show up. 
-#### 3. [Features and Technologies](https://github.com/anhnguyen148/savory-journey-website#readme)
+#### 3. [Features and Technologies](https://github.com/anhnguyen148/savory-journey-website/wiki)
 #### 4. How does the backend work? 
 > * [Endpoint for all recipes](https://qanguyen.net/recipes-backend/getAllRecipes.php)
 > * [Endpoint for recipe with id 2](https://qanguyen.net/recipes-backend/getRecipe.php?Id=2)
