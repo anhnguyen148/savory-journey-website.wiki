@@ -14,7 +14,7 @@ Welcome to the "Savory Journey" recipe website! This is a platform dedicated to 
 
 ## Technologies Used
 - **Frontend:** HTML, CSS, Bootstrap 5, Vanilla JavaScript, jQuery
-- **Backend:** Node.js, Express.js
+- **Backend:** PHP
 - **Database:** MySQL
 - **User Authentication:** JSON Web Tokens (JWT)
 
